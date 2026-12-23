@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang='pt'>
+<head>
+<meta charset='utf-8'>
+<title>Economics Dashboard</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #191919;
+       max-width: 980px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+h2 { font-size: 1.2rem; margin-top: 2.2rem; border-bottom: 1px solid #e7e7e7; padding-bottom: .3rem; }
+.nota { color: #666666; font-size: .9rem; }
+img { max-width: 100%; border: 1px solid #e7e7e7; margin: .6rem 0; }
+table { border-collapse: collapse; font-size: .85rem; margin: .6rem 0 1rem; }
+th, td { padding: .25rem .6rem; border-bottom: 1px solid #e7e7e7; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+th { color: #666666; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>Economics Dashboard - Banco de Portugal (BPstat)</h1>
+<p class='nota'>Página gerada em 2026-12-20 18:55. Dados lidos de: pib_otica_despesa_anual.csv, pib_nominal_e_volume.csv, investimento_fbc_fbcf_existencias.csv, http://127.0.0.1:8765/serie_12518350.csv.</p>
+<h2>PIB na ótica da despesa (1995-2025)</h2>
+<p>D = C + I + G + X - M, com C = consumo privado, I = formação bruta de capital, G = consumo público, X = exportações e M = importações de bens e serviços, a preços correntes.</p>
+<p>A maior diferença entre D e o PIB publicado foi de 0.000 milhões de euros.</p>
+<p>Em 2025: consumo privado 60.9 % do PIB, investimento 21.3 %, consumo público 17.0 %, exportações 43.4 % e importações 42.7 %.</p>
+<p>Investimento em 2025: a formação bruta de capital fixo é 98.6 % da FBC; a variação de existências vale 656.2 e as aquisições líquidas de objetos de valor 260.4 milhões de euros.</p>
+<img src='ex4_pib_composicao_1995_2025.png' alt='PIB na ótica da despesa (1995-2025)'>
+<img src='ex4_pib_pesos_1995_2025.png' alt='PIB na ótica da despesa (1995-2025)'>
+<img src='ex4_pib_contributos_1995_2025.png' alt='PIB na ótica da despesa (1995-2025)'>
+<table>
+<tr><th>Ano</th><th>C</th><th>I</th><th>G</th><th>X</th><th>M</th><th>D</th><th>PIB</th><th>Cresc. %</th></tr>
+<tr><td>1995</td><td>57 619.1</td><td>21 539.0</td><td>15 546.0</td><td>23 832.7</td><td>29 508.3</td><td>89 028.6</td><td>89 028.6</td><td>-</td></tr>
+<tr><td>1996</td><td>61 353.1</td><td>23 029.7</td><td>16 680.0</td><td>25 048.9</td><td>31 760.0</td><td>94 351.6</td><td>94 351.6</td><td>5.98</td></tr>
+<tr><td>1997</td><td>65 362.6</td><td>27 142.6</td><td>18 008.8</td><td>27 787.1</td><td>35 970.2</td><td>102 331.0</td><td>102 331.0</td><td>8.46</td></tr>
+<tr><td>1998</td><td>70 206.9</td><td>31 531.7</td><td>19 823.3</td><td>30 434.7</td><td>40 643.2</td><td>111 353.4</td><td>111 353.4</td><td>8.82</td></tr>
+<tr><td>1999</td><td>75 727.5</td><td>34 718.2</td><td>21 537.0</td><td>31 673.3</td><td>44 052.7</td><td>119 603.3</td><td>119 603.3</td><td>7.41</td></tr>
+<tr><td>2000</td><td>81 498.5</td><td>36 953.4</td><td>24 144.4</td><td>36 218.8</td><td>50 400.6</td><td>128 414.4</td><td>128 414.4</td><td>7.37</td></tr>
+<tr><td>2001</td><td>85 363.2</td><td>38 230.8</td><td>26 053.5</td><td>37 253.0</td><td>51 125.6</td><td>135 775.0</td><td>135 775.0</td><td>5.73</td></tr>
+<tr><td>2002</td><td>89 473.6</td><td>36 927.7</td><td>27 787.5</td><td>38 594.2</td><td>50 228.8</td><td>142 554.3</td><td>142 554.3</td><td>4.99</td></tr>
+<tr><td>2003</td><td>92 379.5</td><td>33 763.2</td><td>29 280.3</td><td>39 974.7</td><td>49 329.7</td><td>146 067.9</td><td>146 067.9</td><td>2.46</td></tr>
+<tr><td>2004</td><td>96 959.2</td><td>36 272.1</td><td>30 999.8</td><td>42 122.6</td><td>54 105.3</td><td>152 248.4</td><td>152 248.4</td><td>4.23</td></tr>
+<tr><td>2005</td><td>102 260.9</td><td>37 035.7</td><td>33 171.0</td><td>42 942.7</td><td>56 857.5</td><td>158 552.7</td><td>158 552.7</td><td>4.14</td></tr>
+<tr><td>2006</td><td>107 485.6</td><td>38 116.3</td><td>33 680.4</td><td>50 472.4</td><td>63 494.3</td><td>166 260.5</td><td>166 260.5</td><td>4.86</td></tr>
+<tr><td>2007</td><td>113 909.0</td><td>40 536.5</td><td>34 300.5</td><td>54 740.6</td><td>68 003.2</td><td>175 483.4</td><td>175 483.4</td><td>5.55</td></tr>
+<tr><td>2008</td><td>118 731.5</td><td>42 231.5</td><td>35 250.5</td><td>55 989.5</td><td>73 100.2</td><td>179 102.8</td><td>179 102.8</td><td>2.06</td></tr>
+<tr><td>2009</td><td>113 679.6</td><td>36 561.2</td><td>37 288.5</td><td>47 877.7</td><td>59 990.6</td><td>175 416.4</td><td>175 416.4</td><td>-2.06</td></tr>
+<tr><td>2010</td><td>118 450.2</td><td>38 129.4</td><td>37 011.4</td><td>54 007.7</td><td>67 738.4</td><td>179 860.4</td><td>179 860.4</td><td>2.53</td></tr>
+<tr><td>2011</td><td>116 079.1</td><td>32 903.4</td><td>34 713.6</td><td>60 673.7</td><td>68 051.8</td><td>176 318.0</td><td>176 318.0</td><td>-1.97</td></tr>
+<tr><td>2012</td><td>111 963.4</td><td>26 551.0</td><td>30 857.1</td><td>63 578.7</td><td>64 411.5</td><td>168 538.8</td><td>168 538.8</td><td>-4.41</td></tr>
+<tr><td>2013</td><td>111 646.9</td><td>25 061.2</td><td>32 094.6</td><td>67 526.0</td><td>65 653.0</td><td>170 675.6</td><td>170 675.6</td><td>1.27</td></tr>
+<tr><td>2014</td><td>114 534.3</td><td>26 574.5</td><td>31 819.0</td><td>69 595.2</td><td>69 336.3</td><td>173 186.7</td><td>173 186.7</td><td>1.47</td></tr>
+<tr><td>2015</td><td>117 450.1</td><td>28 591.6</td><td>32 022.3</td><td>72 990.7</td><td>71 662.0</td><td>179 392.7</td><td>179 392.7</td><td>3.58</td></tr>
+<tr><td>2016</td><td>121 508.1</td><td>29 873.8</td><td>32 784.9</td><td>75 214.1</td><td>73 000.2</td><td>186 380.7</td><td>186 380.7</td><td>3.90</td></tr>
+<tr><td>2017</td><td>125 659.3</td><td>34 109.1</td><td>33 634.0</td><td>83 956.9</td><td>81 850.1</td><td>195 509.1</td><td>195 509.1</td><td>4.90</td></tr>
+<tr><td>2018</td><td>130 983.6</td><td>37 975.2</td><td>34 768.9</td><td>89 538.0</td><td>88 268.1</td><td>204 997.6</td><td>204 997.6</td><td>4.85</td></tr>
+<tr><td>2019</td><td>136 737.8</td><td>40 256.0</td><td>36 348.0</td><td>93 631.5</td><td>92 483.5</td><td>214 489.9</td><td>214 489.9</td><td>4.63</td></tr>
+<tr><td>2020</td><td>128 047.1</td><td>39 037.7</td><td>37 961.8</td><td>74 896.8</td><td>78 910.6</td><td>201 032.7</td><td>201 032.7</td><td>-6.27</td></tr>
+<tr><td>2021</td><td>137 058.3</td><td>45 322.5</td><td>40 124.3</td><td>89 949.7</td><td>95 961.1</td><td>216 493.7</td><td>216 493.7</td><td>7.69</td></tr>
+<tr><td>2022</td><td>155 215.3</td><td>52 142.2</td><td>42 456.4</td><td>120 714.1</td><td>126 570.9</td><td>243 957.1</td><td>243 957.1</td><td>12.69</td></tr>
+<tr><td>2023</td><td>166 611.9</td><td>55 430.6</td><td>45 148.9</td><td>127 470.4</td><td>124 309.2</td><td>270 352.6</td><td>270 352.6</td><td>10.82</td></tr>
+<tr><td>2024</td><td>176 844.2</td><td>59 470.8</td><td>48 725.1</td><td>133 012.4</td><td>126 899.7</td><td>291 152.8</td><td>291 152.8</td><td>7.69</td></tr>
+<tr><td>2025</td><td>188 036.0</td><td>65 630.6</td><td>52 586.6</td><td>133 901.8</td><td>131 616.7</td><td>308 538.2</td><td>308 538.2</td><td>5.97</td></tr>
+</table>
+<h2>Deflator do PIB: crescimento nominal, real e dos preços</h2>
+<p>Deflator implícito = PIB a preços correntes / PIB em volume (dados encadeados) x 100; vale 100 no ano de referência dos dados encadeados.</p>
+<img src='ex4_deflator_1995_2025.png' alt='Deflator do PIB: crescimento nominal, real e dos preços'>
+<table>
+<tr><th>Ano</th><th>Deflator</th><th>Nominal %</th><th>Real %</th><th>Preços %</th></tr>
+<tr><td>1995</td><td>55.77</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>1996</td><td>57.10</td><td>5.98</td><td>3.50</td><td>2.39</td></tr>
+<tr><td>1997</td><td>59.32</td><td>8.46</td><td>4.40</td><td>3.89</td></tr>
+<tr><td>1998</td><td>61.59</td><td>8.82</td><td>4.81</td><td>3.83</td></tr>
+<tr><td>1999</td><td>63.66</td><td>7.41</td><td>3.91</td><td>3.37</td></tr>
+<tr><td>2000</td><td>65.84</td><td>7.37</td><td>3.82</td><td>3.42</td></tr>
+<tr><td>2001</td><td>68.29</td><td>5.73</td><td>1.94</td><td>3.72</td></tr>
+<tr><td>2002</td><td>71.15</td><td>4.99</td><td>0.77</td><td>4.19</td></tr>
+<tr><td>2003</td><td>73.59</td><td>2.46</td><td>-0.93</td><td>3.43</td></tr>
+<tr><td>2004</td><td>75.35</td><td>4.23</td><td>1.79</td><td>2.40</td></tr>
+<tr><td>2005</td><td>77.86</td><td>4.14</td><td>0.78</td><td>3.33</td></tr>
+<tr><td>2006</td><td>80.34</td><td>4.86</td><td>1.63</td><td>3.18</td></tr>
+<tr><td>2007</td><td>82.73</td><td>5.55</td><td>2.51</td><td>2.97</td></tr>
+<tr><td>2008</td><td>84.16</td><td>2.06</td><td>0.32</td><td>1.74</td></tr>
+<tr><td>2009</td><td>85.09</td><td>-2.06</td><td>-3.12</td><td>1.10</td></tr>
+<tr><td>2010</td><td>85.75</td><td>2.53</td><td>1.74</td><td>0.78</td></tr>
+<tr><td>2011</td><td>85.53</td><td>-1.97</td><td>-1.71</td><td>-0.26</td></tr>
+<tr><td>2012</td><td>85.21</td><td>-4.41</td><td>-4.05</td><td>-0.38</td></tr>
+<tr><td>2013</td><td>87.15</td><td>1.27</td><td>-0.98</td><td>2.27</td></tr>
+<tr><td>2014</td><td>87.78</td><td>1.47</td><td>0.74</td><td>0.72</td></tr>
+<tr><td>2015</td><td>89.50</td><td>3.58</td><td>1.59</td><td>1.96</td></tr>
+<tr><td>2016</td><td>91.16</td><td>3.90</td><td>2.00</td><td>1.85</td></tr>
+<tr><td>2017</td><td>92.56</td><td>4.90</td><td>3.31</td><td>1.53</td></tr>
+<tr><td>2018</td><td>94.27</td><td>4.85</td><td>2.95</td><td>1.85</td></tr>
+<tr><td>2019</td><td>96.00</td><td>4.63</td><td>2.75</td><td>1.83</td></tr>
+<tr><td>2020</td><td>98.02</td><td>-6.27</td><td>-8.20</td><td>2.10</td></tr>
+<tr><td>2021</td><td>100.00</td><td>7.69</td><td>5.56</td><td>2.02</td></tr>
+<tr><td>2022</td><td>105.33</td><td>12.69</td><td>6.99</td><td>5.33</td></tr>
+<tr><td>2023</td><td>113.21</td><td>10.82</td><td>3.10</td><td>7.49</td></tr>
+<tr><td>2024</td><td>118.72</td><td>7.69</td><td>2.70</td><td>4.87</td></tr>
+<tr><td>2025</td><td>123.48</td><td>5.97</td><td>1.88</td><td>4.01</td></tr>
+</table>
+<h2>Taxa de variação homóloga: PIB a preços de mercado a preços correntes, valores anuais</h2>
+<p>Período: todo o período. Unidade: Taxa de variação (%).</p>
+<img src='ex4_variacao_pib_a_precos_de_mercado_a.png' alt='Taxa de variação homóloga: PIB a preços de mercado a preços correntes, valores anuais'>
+<table>
+<tr><th>Estatística</th><th>Valor</th></tr>
+<tr><td>Observações</td><td>30</td></tr>
+<tr><td>Primeiro valor</td><td>5.98 (1996)</td></tr>
+<tr><td>Último valor</td><td>5.97 (2025)</td></tr>
+<tr><td>Mínimo</td><td>-6.27 (2020)</td></tr>
+<tr><td>Máximo</td><td>12.69 (2022)</td></tr>
+<tr><td>Média</td><td>4.31</td></tr>
+<tr><td>Desvio-padrão</td><td>4.15</td></tr>
+</table>
+<h2>Comparação de séries (índice, 1.º período = 100)</h2>
+<p>Séries: Exportações de bens e serviços a preços correntes, valores anuais; Importações de bens e serviços a preços correntes, valores anuais. Período: 2010-fim.</p>
+<img src='ex4_comparacao_12518352_12518343.png' alt='Comparação de séries (índice, 1.º período = 100)'>
+</body>
+</html>

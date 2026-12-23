@@ -1,0 +1,79 @@
+=== Jogo do Galo 2.0: resultados experimentais ===
+
+1. Verificação exaustiva (o adversário experimenta todas as jogadas possíveis)
+   Computador  Começa  Partidas Vitórias  Empates Derrotas
+   X           X           1240     1176       64        0
+   X           O           1408     1008      400        0
+   O           X           1408     1008      400        0
+   O           O           1240     1176       64        0
+
+2/3. Partidas simuladas (1000 de cada; quem começa alterna)
+   Jogo                                   Partidas  Vence X  Vence O  Empates  Distintas
+   Computador (X) vs Computador (O)           1000        0        0     1000         32
+   Computador (X) vs aleatório (O)            1000      936        0       64        735
+   Aleatório (X) vs Computador (O)            1000        0      934       66        722
+   Aleatório (X) vs aleatório (O)             1000      447      422      131        995
+
+4. Situações de jogo (G = ganha, E = empata, P = perde, com jogo perfeito)
+
+   Abertura: tabuleiro vazio (joga o X)
+       E | E | E
+      ---+---+---
+       E | E | E
+      ---+---+---
+       E | E | E
+   Jogadas que o computador pode escolher: [1, 3, 7, 9]   esperado: [1, 3, 7, 9]   -> OK
+
+   Resposta a uma abertura no canto (joga o O)
+       X | P | P
+      ---+---+---
+       P | E | P
+      ---+---+---
+       P | P | P
+   Jogadas que o computador pode escolher: [5]   esperado: [5]   -> OK
+
+   Resposta a uma abertura no centro (joga o O)
+       E | P | E
+      ---+---+---
+       P | X | P
+      ---+---+---
+       E | P | E
+   Jogadas que o computador pode escolher: [1, 3, 7, 9]   esperado: [1, 3, 7, 9]   -> OK
+
+   Ganhar em vez de bloquear (joga o X)
+       X | X | G
+      ---+---+---
+       O | O | E
+      ---+---+---
+       P | P | P
+   Jogadas que o computador pode escolher: [3]   esperado: [3]   -> OK
+
+   Bloquear a ameaça do adversário (joga o X)
+       O | O | G
+      ---+---+---
+       P | X | P
+      ---+---+---
+       P | P | X
+   Jogadas que o computador pode escolher: [3]   esperado: [3]   -> OK
+
+   Criar um garfo (duas ameaças) (joga o X)
+       X | O | E
+      ---+---+---
+       G | X | E
+      ---+---+---
+       G | E | O
+   Jogadas que o computador pode escolher: [4, 7]   esperado: [4, 7]   -> OK
+
+   Defender um garfo: cantos opostos (joga o O)
+       X | E | P
+      ---+---+---
+       E | O | E
+      ---+---+---
+       P | E | X
+   Jogadas que o computador pode escolher: [2, 4, 6, 8]   esperado: [2, 4, 6, 8]   -> OK
+
+5. Memoização (valor do tabuleiro vazio, vez do X)
+   Sem memória: valor 0, 549946 chamadas, 1.13 s
+   Com memória: valor 0, 16168 chamadas, 5478 posições calculadas, 0.024 s (47x mais rápido)
+
+Resumo gravado em resultados/ex2_resumo.csv

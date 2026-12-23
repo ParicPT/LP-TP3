@@ -1,0 +1,15 @@
+=== Simulação de um dia de vendas ===
+Pedidos: 1500  aceites: 478  recusados: 1022 (325 com o bloco fora da fila, 697 com lugares já ocupados)
+Verificações da receita e da ocupação, uma após cada pedido: 1500, todas certas
+Receita somada reserva a reserva: 11034.00 €
+
+  Sala                  15h00    18h00    21h00      Dia     Receita
+  Sala 1               38.7 %   57.3 %   67.3 %   54.4 %   1837.50 €
+  Sala 2               52.4 %   57.1 %   66.7 %   58.7 %   2368.00 €
+  Sala 3 - Grande      28.9 %   50.6 %   51.9 %   43.8 %   4493.50 €
+  Sala 4 - Pequena     49.0 %   67.7 %   72.9 %   63.2 %   1183.00 €
+  Sala 5 - VIP         52.1 %   62.5 %   85.4 %   66.7 %   1152.00 €
+  Centro comercial     39.2 %   55.8 %   62.2 %   52.4 %  11034.00 €
+  Lugares ocupados: 1292 de 2466
+
+CSV e gráficos gravados em resultados

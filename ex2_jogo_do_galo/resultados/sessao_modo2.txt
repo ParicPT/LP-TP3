@@ -1,0 +1,274 @@
+=== Jogo do Galo (Tic-Tac-Toe) - Versão 2.0 ===
+Escolha a casa pelo seu número (1-9). Quem começa alterna de partida para partida.
+Modos de jogo:
+  1 - Humano contra Humano
+  2 - Humano (O) contra Computador (X)
+  3 - Computador contra Computador
+Escolha o modo (1-3): 2
+
+Modo: Humano (O) contra Computador (X)
+
+=============== Partida 1 (começa o X) ===============
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+
+Computador (X) joga na posição 7. Com jogo perfeito dos dois lados, o computador empata.
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ X | 8 | 9
+
+Jogador O, escolha uma posição (1-9): abc
+  Jogada inválida: escreva um número de 1 a 9.
+Jogador O, escolha uma posição (1-9): 0
+  Jogada inválida: a posição tem de estar entre 1 e 9.
+Jogador O, escolha uma posição (1-9): 7
+  Jogada inválida: a posição 7 já está ocupada.
+Jogador O, escolha uma posição (1-9): 8
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ X | O | 9
+
+Computador (X) joga na posição 1. Com jogo perfeito dos dois lados, o computador ganha.
+
+ X | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ X | O | 9
+
+Jogador O, escolha uma posição (1-9): 4
+
+ X | 2 | 3
+---+---+---
+ O | 5 | 6
+---+---+---
+ X | O | 9
+
+Computador (X) joga na posição 5. Com jogo perfeito dos dois lados, o computador ganha.
+
+ X | 2 | 3
+---+---+---
+ O | X | 6
+---+---+---
+ X | O | 9
+
+Jogador O, escolha uma posição (1-9): 9
+
+ X | 2 | 3
+---+---+---
+ O | X | 6
+---+---+---
+ X | O | O
+
+Computador (X) joga na posição 3. Com jogo perfeito dos dois lados, o computador ganha.
+
+ X |   | X
+---+---+---
+ O | X |  
+---+---+---
+ X | O | O
+
+*** Vitória do jogador X (Computador)! ***
+
+Score ao fim de 1 partida(s):
+  Jogador        | Vitórias | Derrotas | Empates
+  ---------------+----------+----------+--------
+  X (Computador) |    1     |    0     |    0   
+  O (Humano)     |    0     |    1     |    0   
+
+Jogar outra partida? (s/n): talvez
+  Responda 's' (sim) ou 'n' (não).
+
+Jogar outra partida? (s/n): s
+
+=============== Partida 2 (começa o O) ===============
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+
+Jogador O, escolha uma posição (1-9): 5
+
+ 1 | 2 | 3
+---+---+---
+ 4 | O | 6
+---+---+---
+ 7 | 8 | 9
+
+Computador (X) joga na posição 1. Com jogo perfeito dos dois lados, o computador empata.
+
+ X | 2 | 3
+---+---+---
+ 4 | O | 6
+---+---+---
+ 7 | 8 | 9
+
+Jogador O, escolha uma posição (1-9): 3
+
+ X | 2 | O
+---+---+---
+ 4 | O | 6
+---+---+---
+ 7 | 8 | 9
+
+Computador (X) joga na posição 7. Com jogo perfeito dos dois lados, o computador empata.
+
+ X | 2 | O
+---+---+---
+ 4 | O | 6
+---+---+---
+ X | 8 | 9
+
+Jogador O, escolha uma posição (1-9): 4
+
+ X | 2 | O
+---+---+---
+ O | O | 6
+---+---+---
+ X | 8 | 9
+
+Computador (X) joga na posição 6. Com jogo perfeito dos dois lados, o computador empata.
+
+ X | 2 | O
+---+---+---
+ O | O | X
+---+---+---
+ X | 8 | 9
+
+Jogador O, escolha uma posição (1-9): 2
+
+ X | O | O
+---+---+---
+ O | O | X
+---+---+---
+ X | 8 | 9
+
+Computador (X) joga na posição 8. Com jogo perfeito dos dois lados, o computador empata.
+
+ X | O | O
+---+---+---
+ O | O | X
+---+---+---
+ X | X | 9
+
+Jogador O, escolha uma posição (1-9): 9
+
+ X | O | O
+---+---+---
+ O | O | X
+---+---+---
+ X | X | O
+
+*** Empate! ***
+
+Score ao fim de 2 partida(s):
+  Jogador        | Vitórias | Derrotas | Empates
+  ---------------+----------+----------+--------
+  X (Computador) |    1     |    0     |    1   
+  O (Humano)     |    0     |    1     |    1   
+
+Jogar outra partida? (s/n): s
+
+=============== Partida 3 (começa o X) ===============
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+
+Computador (X) joga na posição 3. Com jogo perfeito dos dois lados, o computador empata.
+
+ 1 | 2 | X
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+
+Jogador O, escolha uma posição (1-9): 5
+
+ 1 | 2 | X
+---+---+---
+ 4 | O | 6
+---+---+---
+ 7 | 8 | 9
+
+Computador (X) joga na posição 1. Com jogo perfeito dos dois lados, o computador empata.
+
+ X | 2 | X
+---+---+---
+ 4 | O | 6
+---+---+---
+ 7 | 8 | 9
+
+Jogador O, escolha uma posição (1-9): 2
+
+ X | O | X
+---+---+---
+ 4 | O | 6
+---+---+---
+ 7 | 8 | 9
+
+Computador (X) joga na posição 8. Com jogo perfeito dos dois lados, o computador empata.
+
+ X | O | X
+---+---+---
+ 4 | O | 6
+---+---+---
+ 7 | X | 9
+
+Jogador O, escolha uma posição (1-9): 4
+
+ X | O | X
+---+---+---
+ O | O | 6
+---+---+---
+ 7 | X | 9
+
+Computador (X) joga na posição 6. Com jogo perfeito dos dois lados, o computador empata.
+
+ X | O | X
+---+---+---
+ O | O | X
+---+---+---
+ 7 | X | 9
+
+Jogador O, escolha uma posição (1-9): 9
+
+ X | O | X
+---+---+---
+ O | O | X
+---+---+---
+ 7 | X | O
+
+Computador (X) joga na posição 7. Com jogo perfeito dos dois lados, o computador empata.
+
+ X | O | X
+---+---+---
+ O | O | X
+---+---+---
+ X | X | O
+
+*** Empate! ***
+
+Score ao fim de 3 partida(s):
+  Jogador        | Vitórias | Derrotas | Empates
+  ---------------+----------+----------+--------
+  X (Computador) |    1     |    0     |    2   
+  O (Humano)     |    0     |    1     |    2   
+
+Jogar outra partida? (s/n): n
+
+Fim do jogo. Obrigado por jogarem!

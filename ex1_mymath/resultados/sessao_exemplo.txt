@@ -1,0 +1,147 @@
+=== MyMath: biblioteca de funções matemáticas ===
+Ângulos em radianos. Exemplos de valores: 2,5  -1  pi  pi/4  3pi/2
+
+------------------- MENU -------------------
+1 - Raiz quadrada (algoritmo de Heron)
+2 - Seno          sin(x)
+3 - Cosseno       cos(x)
+4 - Tangente      tan(x)
+5 - Cotangente    cot(x)
+6 - Exponencial   exp(x)
+7 - Todas as funções para valores predefinidos
+0 - Sair
+Opção: 1
+Número a (a >= 0): -4
+  Erro: a raiz quadrada só está definida para a >= 0.
+Número a (a >= 0): 2
+  Iterações do algoritmo de Heron (x0 = (a + 1) / 2):
+    x0   = 1.500000000000000
+    x1   = 1.416666666666667
+    x2   = 1.414215686274510
+    x3   = 1.414213562374690
+    x4   = 1.414213562373095
+    x5   = 1.414213562373095
+  MyMath : sqrt(2) = 1.414213562373095
+  math   : sqrt(2) = 1.414213562373095
+  Diferença: 2.220e-16  (15 casas decimais e 15 algarismos significativos corretos)
+
+------------------- MENU -------------------
+1 - Raiz quadrada (algoritmo de Heron)
+2 - Seno          sin(x)
+3 - Cosseno       cos(x)
+4 - Tangente      tan(x)
+5 - Cotangente    cot(x)
+6 - Exponencial   exp(x)
+7 - Todas as funções para valores predefinidos
+0 - Sair
+Opção: 2
+x (radianos nas funções trigonométricas): pi/6
+Número de termos N (1 a 100, Enter = 20): 3
+  MyMath (N = 3) : sin(pi/6) = 0.500002132588792
+  math           : sin(pi/6) = 0.500000000000000
+  Diferença: 2.133e-06  (5 casas decimais e 5 algarismos significativos corretos)
+
+------------------- MENU -------------------
+1 - Raiz quadrada (algoritmo de Heron)
+2 - Seno          sin(x)
+3 - Cosseno       cos(x)
+4 - Tangente      tan(x)
+5 - Cotangente    cot(x)
+6 - Exponencial   exp(x)
+7 - Todas as funções para valores predefinidos
+0 - Sair
+Opção: 2
+x (radianos nas funções trigonométricas): pi/6
+Número de termos N (1 a 100, Enter = 20): 
+  MyMath (N = 20) : sin(pi/6) = 0.500000000000000
+  math            : sin(pi/6) = 0.500000000000000
+  Diferença: 0 (os dois valores são o mesmo float)
+
+------------------- MENU -------------------
+1 - Raiz quadrada (algoritmo de Heron)
+2 - Seno          sin(x)
+3 - Cosseno       cos(x)
+4 - Tangente      tan(x)
+5 - Cotangente    cot(x)
+6 - Exponencial   exp(x)
+7 - Todas as funções para valores predefinidos
+0 - Sair
+Opção: 5
+x (radianos nas funções trigonométricas): 0
+Número de termos N (1 a 100, Enter = 20): 
+  Não é possível calcular cot(0): cot(x) não está definida quando sin(x) = 0 (x = k * pi)
+
+------------------- MENU -------------------
+1 - Raiz quadrada (algoritmo de Heron)
+2 - Seno          sin(x)
+3 - Cosseno       cos(x)
+4 - Tangente      tan(x)
+5 - Cotangente    cot(x)
+6 - Exponencial   exp(x)
+7 - Todas as funções para valores predefinidos
+0 - Sair
+Opção: 6
+x (radianos nas funções trigonométricas): 1
+Número de termos N (1 a 100, Enter = 20): 5
+  MyMath (N = 5) : exp(1) = 2.708333333333333
+  math           : exp(1) = 2.718281828459045
+  Diferença: 9.948e-03  (1 casa decimal e 2 algarismos significativos corretos)
+
+------------------- MENU -------------------
+1 - Raiz quadrada (algoritmo de Heron)
+2 - Seno          sin(x)
+3 - Cosseno       cos(x)
+4 - Tangente      tan(x)
+5 - Cotangente    cot(x)
+6 - Exponencial   exp(x)
+7 - Todas as funções para valores predefinidos
+0 - Sair
+Opção: 6
+x (radianos nas funções trigonométricas): abc
+  Erro: 'abc' não é um número válido (exemplos: 2,5  -1  pi/4  3pi/2).
+x (radianos nas funções trigonométricas): -20
+Número de termos N (1 a 100, Enter = 20): 
+  MyMath (N = 20) : exp(-20) = 2.061153622438536e-09
+  math            : exp(-20) = 2.061153622438558e-09
+  Diferença: 2.151e-23  (22 casas decimais e 13 algarismos significativos corretos)
+
+------------------- MENU -------------------
+1 - Raiz quadrada (algoritmo de Heron)
+2 - Seno          sin(x)
+3 - Cosseno       cos(x)
+4 - Tangente      tan(x)
+5 - Cotangente    cot(x)
+6 - Exponencial   exp(x)
+7 - Todas as funções para valores predefinidos
+0 - Sair
+Opção: 8
+  Erro: o valor tem de estar entre 0 e 7. Tente novamente.
+Opção: 7
+
+  Séries de Taylor com N = 20 termos
+  Função                   MyMath                 math  Diferença  Casas
+  sqrt(2)       1.414213562373095    1.414213562373095    2.2e-16     15
+  sqrt(10)      3.162277660168379    3.162277660168380    4.4e-16     15
+  sin(pi/6)     0.500000000000000    0.500000000000000    0.0e+00      =
+  sin(1)        0.841470984807897    0.841470984807897    0.0e+00      =
+  cos(pi/3)     0.500000000000000    0.500000000000000    0.0e+00      =
+  cos(2)       -0.416146836547142   -0.416146836547142    5.6e-17     15
+  tan(pi/4)     1.000000000000000    1.000000000000000    1.1e-16     15
+  tan(1)        1.557407724654903    1.557407724654902    2.2e-16     15
+  cot(pi/4)     1.000000000000000    1.000000000000000    2.2e-16     15
+  cot(0.5)      1.830487721712452    1.830487721712452    0.0e+00      =
+  exp(1)        2.718281828459046    2.718281828459045    4.4e-16     15
+  exp(-2)       0.135335283236613    0.135335283236613    8.3e-17     15
+  (Casas = casas decimais corretas; '=' = os dois valores são o mesmo float)
+
+------------------- MENU -------------------
+1 - Raiz quadrada (algoritmo de Heron)
+2 - Seno          sin(x)
+3 - Cosseno       cos(x)
+4 - Tangente      tan(x)
+5 - Cotangente    cot(x)
+6 - Exponencial   exp(x)
+7 - Todas as funções para valores predefinidos
+0 - Sair
+Opção: 0
+Fim do programa.

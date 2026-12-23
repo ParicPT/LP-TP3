@@ -1,0 +1,18 @@
+﻿experiência;descrição;partidas/chamadas;vitórias X/computador;empates;derrotas/vitórias O
+exaustiva;computador X, começa X;1240;1176;64;0
+exaustiva;computador X, começa O;1408;1008;400;0
+exaustiva;computador O, começa X;1408;1008;400;0
+exaustiva;computador O, começa O;1240;1176;64;0
+simulação;Computador (X) vs Computador (O);1000;0;1000;0
+simulação;Computador (X) vs aleatório (O);1000;936;64;0
+simulação;Aleatório (X) vs Computador (O);1000;0;66;934
+simulação;Aleatório (X) vs aleatório (O);1000;447;131;422
+situação;Abertura: tabuleiro vazio;;;;OK
+situação;Resposta a uma abertura no canto;;;;OK
+situação;Resposta a uma abertura no centro;;;;OK
+situação;Ganhar em vez de bloquear;;;;OK
+situação;Bloquear a ameaça do adversário;;;;OK
+situação;Criar um garfo (duas ameaças);;;;OK
+situação;Defender um garfo: cantos opostos;;;;OK
+memoização;"sem memória (chamadas; segundos)";549946;1,13;;
+memoização;"com memória (chamadas; posições; segundos)";16168;5478;0,024;
